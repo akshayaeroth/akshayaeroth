@@ -2,7 +2,7 @@
 <h3 align="center">Data Analyst | Pricing & E-commerce Analytics</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&height=38&lines=WHERE+messy_data+BECOMES+clear_decisions%3B;Price+elasticity+%E2%80%A2+Forecast+lift+%E2%80%A2+Zero+guesswork;Automating+the+boring+stuff+with+Python+%26+SQL;Turning+raw+rows+into+real+revenue+stories" alt="Animated Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=50&lines=XLOOKUP+my+way+out+of+chaos;Pivoting+problems+into+perspectives;No+SELECT+%2A%2C+I+know+what+I+need;The+numbers+look+fine.+Let+me+check+again;" alt="Animated Tagline" />
 </p>
 
 <p align="center">
