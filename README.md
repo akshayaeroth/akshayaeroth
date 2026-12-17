@@ -49,7 +49,7 @@ I enjoy turning messy spreadsheets and multi-source datasets into clear insights
 <br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1300&color=6D28D9&center=true&vCenter=true&width=660&height=34&lines=STATUS%3A+Ready+to+turn+raw+rows+into+smart+moves;NEXT+STEP%3A+Let's+talk+pricing%2C+data+%26+analytics;NO+GUESSWORK+%E2%80%A2+JUST+CLEAN+INSIGHTS" alt="Animated Closing Line" />
+  <img src="cat-typing.gif" alt="Analysis complete: Insights unlocked" width="800"/>
 </p>
 
 <p align="center">
