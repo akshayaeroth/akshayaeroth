@@ -1,48 +1,57 @@
-<h1 align="center">Hi 👋, I'm Akshaya E</h1>
+<h1 align="center">✨ Akshaya E</h1>
+<h3 align="center">Data Analyst | Pricing & E-commerce Analytics</h3>
 
-I'm a Data Analyst with a strong foundation in data analysis, catalog management, and quality control. I excel at analytical problem-solving, collaborating effectively with cross-functional teams, and driving data-driven decision-making. 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&height=38&lines=WHERE+messy_data+BECOMES+clear_decisions%3B;Price+elasticity+%E2%80%A2+Forecast+lift+%E2%80%A2+Zero+guesswork;Automating+the+boring+stuff+with+Python+%26+SQL;Turning+raw+rows+into+real+revenue+stories" alt="Animated Tagline" />
+</p>
 
-Proficient in Python, SQL, Power BI, and Microsoft Excel, I'm dedicated to delivering high-quality data-driven outcomes and enhancing operational efficiency. I'm eager to contribute to impactful projects and continuously learn and grow within the data analytics field.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:EDE9FE,50:FCE7F3,100:E0F2FE&height=3" width="100%" alt="Divider" />
+</p>
 
-👯‍♀️ **I'm looking to collaborate on...**
+### 🌸 About Me
 
-*   **Open-source projects:** I'm particularly interested in projects related to data analysis and data visualization.
-*   **Data science challenges:** I'm open to collaborating with other data enthusiasts on Kaggle competitions or other challenging projects.
+I'm a Data Analyst with 2+ years of experience across pricing analysis, e-commerce analytics, competitor benchmarking, catalog data quality, and workflow automation.
 
+I enjoy turning messy spreadsheets and multi-source datasets into clear insights—and building smart automations that save hours of manual work.
 
-💬 **Ask me about...**
+### ⚡ Quick Facts
 
-*   **Building interactive dashboards:** I'm proficient in creating interactive dashboards using Power BI and can share my expertise.
+- 🔬 **Working on:** Pricing and forecast-vs.-actual tracking, competitor price normalization, and Python workflow automation (scaling product matching from ~400/day manually to 2,000+ in minutes)
+- 📊 **Focus areas:** Pricing intelligence, e-commerce & category performance, competitor benchmarking, data reconciliation, and business operations
+- 🤖 **Also into:** AI, LLM output evaluation, and uncovering hidden patterns in complex datasets
+- 🗣️ **Languages:** English, Malayalam, Tamil
+- 🐾 **Off the clock:** Cuddling my cat or playing a challenging video game
 
+### 🛠️ Core Skills & Tools
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Advance%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Advance Excel" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
 
-😄 **Pronouns:** She/Her
+### 🌐 Let's Connect
 
-⚡️ **Fun fact:** I can't resist a good cuddle with my cat or a challenging video game.
-
-📫 How to reach me **akshayaeroth@gmail.com**
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-    <span>Python</span>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshayae/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.w3schools.com/sql/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="sql" width="40" height="40"/> 
-    <span>SQL</span>
+  <a href="mailto:akshaya.eroth@outlook.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png" alt="excel" width="40" height="40"/> 
-    <span>Excel</span>
-  </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="powerbi" width="40" height="40"/> 
-    <span>Power BI</span>
+  <a href="https://akshayaeroth.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
+<br/>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1300&color=6D28D9&center=true&vCenter=true&width=660&height=34&lines=STATUS%3A+Ready+to+turn+raw+rows+into+smart+moves;NEXT+STEP%3A+Let's+talk+pricing%2C+data+%26+analytics;NO+GUESSWORK+%E2%80%A2+JUST+CLEAN+INSIGHTS" alt="Animated Closing Line" />
+</p>
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://akshayaeroth.github.io//)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshayae/)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:EDE9FE,50:FCE7F3,100:E0F2FE&height=95&section=footer&animation=twinkling" width="100%" alt="Animated Pastel Wave Footer" />
+</p>
